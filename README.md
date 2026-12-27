@@ -1,23 +1,23 @@
 # 📒 Contact Book – Java
 
-A simple, menu-driven **Contact Book application developed using Java** that allows users to efficiently manage and organize their contacts.
+A simple and interactive **Contact Book application built using Java** that helps users manage and organize their contact information efficiently.
 
 ## ✨ Features
 
-- **Add Contact** – Save new contact details.
-- **View Contacts** – Display all saved contacts.
-- **Search Contact** – Find a contact easily.
-- **Delete Contact** – Remove unwanted contacts.
+- **Add Contact** – Add and store new contacts with their details.
+- **View Contacts** – Display all saved contacts in an organized manner.
+- **Search Contact** – Quickly search for a specific contact.
+- **Delete Contact** – Easily remove contacts that are no longer needed.
 
 ## 🚀 How to Run
 
-Compile the Java program:
+**1. Compile the Java program:**
 
 ```bash
 javac ContactBook.java
 ```
 
-Run the application:
+**2. Execute the application:**
 
 ```bash
 java ContactBook
@@ -29,4 +29,4 @@ java ContactBook
 
 ## 👨‍💻 Author
 
-Raj Sharma
+**Raj Sharma**
